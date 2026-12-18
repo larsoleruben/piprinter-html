@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kostplan · 1900 kcal</title>
+<style>
+  :root {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: #1e293b;
+    background: #f1f5f9;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 1.5rem 1rem 3rem; }
+  .wrap { max-width: 880px; margin: 0 auto; }
+
+  header.klinik {
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+    border: 1px solid #bfdbfe;
+    border-radius: 14px;
+    padding: 1.2rem 1.4rem;
+    margin-bottom: 1.5rem;
+  }
+  header.klinik h1 { margin: 0 0 .15rem; font-size: 1.3rem; color: #1d4ed8; }
+  header.klinik p { margin: .1rem 0; font-size: .9rem; color: #334155; }
+  header.klinik .title { font-weight: 600; }
+
+  .plan-header {
+    background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 14px;
+    padding: 1.2rem 1.4rem; text-align: center; margin-bottom: 1.5rem;
+  }
+  .plan-header h2 { margin: 0; font-size: 1.5rem; color: #1e3a8a; }
+  .plan-header .navn { font-size: 1.1rem; color: #1d4ed8; font-weight: 600; margin: .3rem 0 0; }
+  .plan-header .kcal { display: inline-block; margin-top: .5rem; background: #1d4ed8; color: #fff; border-radius: 999px; padding: .3rem 1rem; font-weight: 700; }
+
+  .meal {
+    background: #fff; border: 1px solid #e2e8f0; border-radius: 14px;
+    padding: 1.2rem 1.4rem; margin-bottom: 1.2rem;
+    box-shadow: 0 1px 3px rgba(15,23,42,.06);
+  }
+  .meal-head {
+    display: flex; flex-wrap: wrap; gap: .5rem; align-items: baseline;
+    justify-content: space-between; border-bottom: 2px solid #dbeafe;
+    padding-bottom: .5rem; margin-bottom: .8rem;
+  }
+  .meal-head h3 { margin: 0; font-size: 1.15rem; color: #1e3a8a; text-transform: uppercase; letter-spacing: .04em; }
+  .meal-head .macros { display: flex; gap: .5rem; }
+  .macro { background: #eff6ff; color: #1d4ed8; font-weight: 700; font-size: .85rem; border-radius: 999px; padding: .2rem .7rem; }
+
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: .4rem .2rem; font-size: .95rem; color: #334155; border-bottom: 1px solid #f1f5f9; vertical-align: top; }
+  td.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; color: #475569; }
+  tr:last-child td { border-bottom: none; }
+
+  .eller {
+    margin: .8rem 0; text-align: center; font-weight: 700; color: #1d4ed8;
+    font-size: .85rem; text-transform: uppercase; letter-spacing: .08em;
+  }
+  .eller::before, .eller::after { content: "—"; color: #93c5fd; margin: 0 .5rem; }
+  .alt-protein { text-align: right; color: #64748b; font-size: .85rem; font-weight: 600; margin: .2rem 0 .5rem; }
+
+  footer {
+    margin-top: 2rem; text-align: center; color: #64748b; font-size: .85rem;
+    background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 1rem;
+  }
+  footer strong { color: #1d4ed8; }
+
+  .note { margin-top: 1.5rem; font-size: .8rem; color: #94a3b8; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="klinik">
+    <h1>Tine Bjerre</h1>
+    <p class="title">Autoriseret klinisk diætist &amp; VaneCoach</p>
+    <p>Telefon: +45 24 47 85 67 · E-mail: kontakt@tinebjerre-kostklinik.dk · www.tinebjerre-kostklinik.dk</p>
+  </header>
+
+  <div class="plan-header">
+    <h2>Kostplan</h2>
+    <p class="navn">Lars Ole Ruben Christoffersen</p>
+    <span class="kcal">1900 kcal</span>
+  </div>
+
+  <div class="meal">
+    <div class="meal-head">
+      <h3>Morgen</h3>
+      <div class="macros"><span class="macro">350 kcal</span><span class="macro">32 g protein</span></div>
+    </div>
+    <table>
+      <tr><td>350 g skyr natur</td><td class="num">236 kcal</td></tr>
+      <tr><td>100 g æble/pære/appelsin</td><td class="num">46 kcal</td></tr>
+      <tr><td>12 stk nødder (12 g)</td><td class="num">72 kcal</td></tr>
+    </table>
+    <p class="eller">eller</p>
+    <p class="alt-protein">24 g protein</p>
+    <table>
+      <tr><td>1 ½ sk rugbrød (75 g)</td><td class="num">153 kcal</td></tr>
+      <tr><td>2 stk æg</td><td class="num">156 kcal</td></tr>
+      <tr><td>2-3 sk magert kødpålæg max 3 % (35 g)</td><td class="num">38 kcal</td></tr>
+    </table>
+    <p class="eller">eller</p>
+    <p class="alt-protein">16 g protein</p>
+    <table>
+      <tr><td>1 ½ dl havregryn (52 g)</td><td class="num">192 kcal</td></tr>
+      <tr><td>2 dl minimælk</td><td class="num">76 kcal</td></tr>
+      <tr><td>12 stk nødder (12 g)</td><td class="num">72 kcal</td></tr>
+    </table>
+  </div>
+
+  <div class="meal">
+    <div class="meal-head">
+      <h3>Frokost</h3>
+      <div class="macros"><span class="macro">500 kcal</span><span class="macro">39 g protein</span></div>
+    </div>
+    <table>
+      <tr><td>ca. 250 g blandet salat/grøntsager</td><td class="num">100 kcal</td></tr>
+      <tr><td>1 dåse tun i olie, afdryppet (110 g)</td><td class="num">200 kcal</td></tr>
+      <tr><td>2 dl kogt fuldkornspasta (100 g)</td><td class="num">150 kcal</td></tr>
+      <tr><td>1 tsk olivenolie til dressing</td><td class="num">40 kcal</td></tr>
+    </table>
+    <p class="eller">eller</p>
+    <p class="alt-protein">22 g protein</p>
+    <table>
+      <tr><td>3 sk rugbrød (150 g)</td><td class="num">307 kcal</td></tr>
+      <tr><td>7-8 sk magert kød/pålæg 3 % fedt (70 g)</td><td class="num">70 kcal</td></tr>
+      <tr><td>1 spsk remoulade (14 g)</td><td class="num">56 kcal</td></tr>
+      <tr><td>1 spsk ristede løg (5 g)</td><td class="num">30 kcal</td></tr>
+      <tr><td>ca. 100 g grøntsager</td><td class="num">30 kcal</td></tr>
+    </table>
+  </div>
+
+  <div class="meal">
+    <div class="meal-head">
+      <h3>Eftermiddag</h3>
+      <div class="macros"><span class="macro">300 kcal</span><span class="macro">19 g protein</span></div>
+    </div>
+    <table>
+      <tr><td>1 stk fuldkornsbolle (78 g)</td><td class="num">180 kcal</td></tr>
+      <tr><td>2 sk ost 30+/18 % (40 g)</td><td class="num">105 kcal</td></tr>
+    </table>
+  </div>
+
+  <div class="meal">
+    <div class="meal-head">
+      <h3>Aften</h3>
+      <div class="macros"><span class="macro">600 kcal</span><span class="macro">40 g protein</span></div>
+    </div>
+    <table>
+      <tr><td>ca. 150 g magert kød, fisk, fjerkræ</td><td class="num">200 kcal</td></tr>
+      <tr><td>3-4 stk kartofler (255 g) eller 3-4 dl kogt ris/pasta (150 g)</td><td class="num">210 kcal</td></tr>
+      <tr><td>1 spsk olie (stegefedt smides ud og tæller ikke med)</td><td class="num">120 kcal</td></tr>
+      <tr><td>ca. 200 g blandede grøntsager</td><td class="num">70 kcal</td></tr>
+    </table>
+  </div>
+
+  <div class="meal">
+    <div class="meal-head">
+      <h3>Sen aften</h3>
+      <div class="macros"><span class="macro">150 kcal</span><span class="macro">28 g protein</span></div>
+    </div>
+    <table>
+      <tr><td>40 g Bodylab whey proteinpulver</td><td class="num">157 kcal</td></tr>
+    </table>
+    <p class="eller">eller</p>
+    <table>
+      <tr><td>30 g chokolade</td><td class="num">160 kcal</td></tr>
+    </table>
+  </div>
+
+  <footer>
+    <strong>Tine Bjerre</strong> · Hundige Storcenter/Waves · Over Bølgen 2A, 2. sal · 2670 Greve
+  </footer>
+
+  <p class="note">Kostplanen er personlig og udarbejdet af en autoriseret klinisk diætist. Spørgsmål? Kontakt klinikken.</p>
+</div>
+</body>
+</html>

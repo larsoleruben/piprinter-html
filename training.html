@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My Training Week</title>
+<style>
+  :root {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: #1f2937;
+    background: #f1f5f9;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 1.5rem 1rem 3rem; }
+  .wrap { max-width: 880px; margin: 0 auto; }
+  header { text-align: center; margin-bottom: 2rem; }
+  header h1 { margin: 0 0 .25rem; font-size: 2rem; letter-spacing: -.02em; }
+  header p { margin: 0; color: #64748b; }
+  .legend { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; margin-top: 1rem; font-size: .85rem; }
+  .legend span { display: inline-flex; align-items: center; gap: .4rem; background: #fff; border: 1px solid #e2e8f0; border-radius: 999px; padding: .25rem .7rem; }
+  .dot { width: .7rem; height: .7rem; border-radius: 50%; display: inline-block; }
+  .dot.easy { background: #34d399; }
+  .dot.hard { background: #f87171; }
+  .dot.ruck { background: #818cf8; }
+  .dot.rest { background: #94a3b8; }
+  .dot.outdoor { background: #f59e0b; }
+
+  .days { display: grid; gap: 1rem; }
+  .day {
+    background: #fff; border-radius: 14px; padding: 1.1rem 1.3rem;
+    border: 1px solid #e2e8f0; box-shadow: 0 1px 3px rgba(15,23,42,.06);
+    display: flex; gap: 1rem; align-items: flex-start;
+  }
+  .day .label {
+    flex: 0 0 4.5rem; text-align: center; font-weight: 700;
+    text-transform: uppercase; letter-spacing: .05em; font-size: .8rem;
+    padding-top: .2rem;
+  }
+  .badge {
+    display: inline-block; margin-top: .3rem; padding: .15rem .5rem;
+    border-radius: 999px; font-size: .7rem; font-weight: 600;
+  }
+  .b-easy { background: #d1fae5; color: #065f46; }
+  .b-hard { background: #fee2e2; color: #991b1b; }
+  .b-ruck { background: #e0e7ff; color: #3730a3; }
+  .b-rest { background: #f1f5f9; color: #475569; }
+  .b-outdoor { background: #fef3c7; color: #92400e; }
+
+  .day h2 { margin: 0 0 .35rem; font-size: 1.05rem; }
+  .day p { margin: .3rem 0 0; color: #475569; font-size: .95rem; line-height: 1.45; }
+  .day ul { margin: .5rem 0 0; padding-left: 1.1rem; color: #475569; font-size: .9rem; line-height: 1.5; }
+
+  .rules { margin-top: 2.5rem; background: #fff; border-radius: 14px; padding: 1.4rem 1.5rem; border: 1px solid #e2e8f0; }
+  .rules h2 { margin: 0 0 .6rem; font-size: 1.15rem; }
+  .rules li { margin: .4rem 0; color: #334155; line-height: 1.5; font-size: .95rem; }
+  footer { text-align: center; color: #94a3b8; font-size: .8rem; margin-top: 2rem; }
+
+  @media (max-width: 560px) {
+    .day { flex-direction: column; gap: .4rem; }
+    .day .label { display: flex; gap: .5rem; align-items: center; text-align: left; }
+    header h1 { font-size: 1.5rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>My Training Week</h1>
+    <p>Getting back in shape at 66 &middot; cycling + rucking &middot; hard days spaced 48&ndash;72 h apart</p>
+    <div class="legend">
+      <span><i class="dot easy"></i>Easy ride</span>
+      <span><i class="dot hard"></i>Hard ride</span>
+      <span><i class="dot ruck"></i>Ruck</span>
+      <span><i class="dot outdoor"></i>Outdoor ride</span>
+      <span><i class="dot rest"></i>Rest</span>
+    </div>
+  </header>
+
+  <div class="days">
+    <div class="day">
+      <div class="label">Mon<span class="badge b-easy">Easy</span></div>
+      <div>
+        <h2>Home trainer &mdash; 30&ndash;45 min easy spin</h2>
+        <p>Conversational pace, high cadence, no strain. This is the bread and butter: easy work rebuilds endurance and costs almost no recovery.</p>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="label">Tue<span class="badge b-ruck">Ruck</span></div>
+      <div>
+        <h2>Ruck walk &mdash; 30&ndash;60 min</h2>
+        <p>Light pack, brisk but able to talk. Loads bones, core and back, things cycling completely misses.</p>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="label">Wed<span class="badge b-hard">Hard</span></div>
+      <div>
+        <h2>Home trainer &mdash; interval session</h2>
+        <ul>
+          <li>10&ndash;15 min easy warm-up</li>
+          <li>3&ndash;4 &times; 5&ndash;8 min at &ldquo;comfortably hard&rdquo;, 3 min easy between</li>
+          <li>10 min easy cool-down</li>
+        </ul>
+        <p>Fan on, towel ready, race replay or virtual group ride to pass the time.</p>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="label">Thu<span class="badge b-rest">Rest</span></div>
+      <div>
+        <h2>Rest day or short easy walk</h2>
+        <p>Recovery IS training at 66. If you feel great, a gentle 20-min walk is fine &mdash; nothing more.</p>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="label">Fri<span class="badge b-easy">Easy</span></div>
+      <div>
+        <h2>Home trainer &mdash; 30&ndash;45 min easy spin</h2>
+        <p>Same as Monday. Legs should feel normal again after Wednesday's effort.</p>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="label">Sat<span class="badge b-outdoor">Outdoor</span></div>
+      <div>
+        <h2>Outdoor ride if the weather allows</h2>
+        <p>The week's long ride, at whatever length feels good outdoors. If it's nasty outside, do another easy trainer ride or a longer ruck instead.</p>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="label">Sun<span class="badge b-ruck">Ruck</span></div>
+      <div>
+        <h2>Ruck walk or rest</h2>
+        <p>Listen to the legs. Tired after Saturday? Take the full rest &mdash; next week's Wednesday intervals will go better for it.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="rules">
+    <h2>The rules that matter</h2>
+    <ul>
+      <li><strong>Only 2 hard days per week</strong> &mdash; always with 48&ndash;72 h between them.</li>
+      <li><strong>Everything else is easy</strong> &mdash; easy means you could hold a conversation the whole time.</li>
+      <li><strong>Check the morning resting heart rate.</strong> If it's noticeably elevated or the legs feel flat, swap the hard day for an easy one.</li>
+      <li><strong>The trainer feels worse than outdoors</strong> because there's no coasting, wind or scenery. A big fan and a virtual group ride fix most of it.</li>
+      <li><strong>Rucking is a bonus, not a third hard day.</strong> Keep the pack light and the pace honest.</li>
+      <li><strong>A nice weekend day outside beats everything.</strong> Shift the plan around to use it.</li>
+    </ul>
+  </div>
+
+  <footer>Training guidance for general fitness &mdash; not medical advice. If in doubt, check with your doctor.</footer>
+</div>
+</body>
+</html>
